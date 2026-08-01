@@ -1,0 +1,278 @@
+{
+  "directories": [
+    {
+      "id": "dir:.",
+      "name": "url-graph",
+      "parent": null,
+      "path": "."
+    },
+    {
+      "id": "dir:tests",
+      "name": "tests",
+      "parent": "dir:.",
+      "path": "tests"
+    }
+  ],
+  "edges": [
+    {
+      "detail": null,
+      "source": "dir:.",
+      "target": "file:README.md",
+      "type": "contains"
+    },
+    {
+      "detail": null,
+      "source": "dir:.",
+      "target": "file:config.yml",
+      "type": "contains"
+    },
+    {
+      "detail": null,
+      "source": "dir:.",
+      "target": "file:main.py",
+      "type": "contains"
+    },
+    {
+      "detail": "argparse",
+      "source": "file:main.py",
+      "target": "module:argparse",
+      "type": "imports"
+    },
+    {
+      "detail": "bs4",
+      "source": "file:main.py",
+      "target": "module:bs4",
+      "type": "imports"
+    },
+    {
+      "detail": "httpx",
+      "source": "file:main.py",
+      "target": "module:httpx",
+      "type": "imports"
+    },
+    {
+      "detail": "neo4j",
+      "source": "file:main.py",
+      "target": "module:neo4j",
+      "type": "imports"
+    },
+    {
+      "detail": "validators",
+      "source": "file:main.py",
+      "target": "module:validators",
+      "type": "imports"
+    },
+    {
+      "detail": "yaml",
+      "source": "file:main.py",
+      "target": "module:yaml",
+      "type": "imports"
+    },
+    {
+      "detail": null,
+      "source": "dir:.",
+      "target": "file:project_map.py",
+      "type": "contains"
+    },
+    {
+      "detail": "__future__",
+      "source": "file:project_map.py",
+      "target": "module:__future__",
+      "type": "imports"
+    },
+    {
+      "detail": "argparse",
+      "source": "file:project_map.py",
+      "target": "module:argparse",
+      "type": "imports"
+    },
+    {
+      "detail": "ast",
+      "source": "file:project_map.py",
+      "target": "module:ast",
+      "type": "imports"
+    },
+    {
+      "detail": "dataclasses",
+      "source": "file:project_map.py",
+      "target": "module:dataclasses",
+      "type": "imports"
+    },
+    {
+      "detail": "json",
+      "source": "file:project_map.py",
+      "target": "module:json",
+      "type": "imports"
+    },
+    {
+      "detail": "os",
+      "source": "file:project_map.py",
+      "target": "module:os",
+      "type": "imports"
+    },
+    {
+      "detail": "pathlib",
+      "source": "file:project_map.py",
+      "target": "module:pathlib",
+      "type": "imports"
+    },
+    {
+      "detail": "typing",
+      "source": "file:project_map.py",
+      "target": "module:typing",
+      "type": "imports"
+    },
+    {
+      "detail": null,
+      "source": "dir:.",
+      "target": "file:requirements.txt",
+      "type": "contains"
+    },
+    {
+      "detail": null,
+      "source": "dir:.",
+      "target": "dir:tests",
+      "type": "contains"
+    },
+    {
+      "detail": null,
+      "source": "dir:tests",
+      "target": "file:tests/test_project_map.py",
+      "type": "contains"
+    },
+    {
+      "detail": "json",
+      "source": "file:tests/test_project_map.py",
+      "target": "module:json",
+      "type": "imports"
+    },
+    {
+      "detail": "pathlib",
+      "source": "file:tests/test_project_map.py",
+      "target": "module:pathlib",
+      "type": "imports"
+    },
+    {
+      "detail": "project_map",
+      "source": "file:tests/test_project_map.py",
+      "target": "module:project_map",
+      "type": "imports"
+    },
+    {
+      "detail": "tempfile",
+      "source": "file:tests/test_project_map.py",
+      "target": "module:tempfile",
+      "type": "imports"
+    },
+    {
+      "detail": "unittest",
+      "source": "file:tests/test_project_map.py",
+      "target": "module:unittest",
+      "type": "imports"
+    },
+    {
+      "detail": null,
+      "source": "file:tests/test_project_map.py",
+      "target": "file:project_map.py",
+      "type": "likely_tests"
+    }
+  ],
+  "files": [
+    {
+      "headings": [
+        "URL-Graph",
+        "Introduction",
+        "Features",
+        "Getting Started",
+        "Prerequisites",
+        "Installation",
+        "Configuration (TODO)",
+        "Running the application",
+        "Access the Neo4j Browser or use Cypher queries to interact with the URL graph.",
+        "Local codebase project maps",
+        "Examples",
+        "With a depth of 1",
+        "With a depth of 3"
+      ],
+      "id": "file:README.md",
+      "language": "Markdown",
+      "name": "README.md",
+      "parent": "dir:.",
+      "path": "README.md",
+      "role": "documentation",
+      "size_bytes": 3971,
+      "suffix": ".md"
+    },
+    {
+      "headings": [],
+      "id": "file:config.yml",
+      "language": "YAML",
+      "name": "config.yml",
+      "parent": "dir:.",
+      "path": "config.yml",
+      "role": "configuration",
+      "size_bytes": 87,
+      "suffix": ".yml"
+    },
+    {
+      "headings": [],
+      "id": "file:main.py",
+      "language": "Python",
+      "name": "main.py",
+      "parent": "dir:.",
+      "path": "main.py",
+      "role": "source",
+      "size_bytes": 2498,
+      "suffix": ".py"
+    },
+    {
+      "headings": [],
+      "id": "file:project_map.py",
+      "language": "Python",
+      "name": "project_map.py",
+      "parent": "dir:.",
+      "path": "project_map.py",
+      "role": "source",
+      "size_bytes": 9929,
+      "suffix": ".py"
+    },
+    {
+      "headings": [],
+      "id": "file:requirements.txt",
+      "language": null,
+      "name": "requirements.txt",
+      "parent": "dir:.",
+      "path": "requirements.txt",
+      "role": "documentation",
+      "size_bytes": 33,
+      "suffix": ".txt"
+    },
+    {
+      "headings": [],
+      "id": "file:tests/test_project_map.py",
+      "language": "Python",
+      "name": "test_project_map.py",
+      "parent": "dir:tests",
+      "path": "tests/test_project_map.py",
+      "role": "test",
+      "size_bytes": 1889,
+      "suffix": ".py"
+    }
+  ],
+  "future_integrations": [
+    "Neo4j export can load this JSON as graph nodes and relationships.",
+    "personal-rag or Codex briefs can consume project-map.json as compact repo context."
+  ],
+  "root": "/home/king/code/url-graph",
+  "schema_version": 1,
+  "summary": {
+    "directories": 2,
+    "edges": 27,
+    "files": 6,
+    "languages": [
+      "Markdown",
+      "Python",
+      "YAML"
+    ]
+  }
+}

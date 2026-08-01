@@ -64,6 +64,64 @@ MATCH (n:Node {url: 'https://example.com'})
 RETURN n, relationship;
 ```
 
+## Local codebase project maps
+
+URL-Graph can also generate a portable JSON map of a local codebase. This path
+is local-first: it uses the Python standard library, does not call AI services,
+and does not require Neo4j.
+
+Run it against this repository or any sibling checkout:
+
+```bash
+python project_map.py . -o project-map.json
+python project_map.py ../TorBotApp -o torbotapp-project-map.json
+```
+
+The generated JSON includes:
+
+- directories and files with basic roles and language hints;
+- README and Markdown headings for documentation wayfinding;
+- containment relationships between directories and files;
+- Python import relationships, plus simple JavaScript and TypeScript import
+  hints;
+- likely test-to-source relationships when names follow common conventions.
+
+This gives coding agents and local RAG tools a compact starting point for
+questions such as which files implement a feature, where docs live, and which
+tests probably cover a module. Neo4j remains a good future export target, but
+JSON is the lowest-friction format and should stay available.
+
+Example output shape:
+
+```json
+{
+  "schema_version": 1,
+  "summary": {
+    "directories": 2,
+    "files": 4,
+    "edges": 7,
+    "languages": ["Markdown", "Python", "YAML"]
+  },
+  "files": [
+    {
+      "id": "file:README.md",
+      "path": "README.md",
+      "language": "Markdown",
+      "role": "documentation",
+      "headings": ["URL-Graph", "Introduction"]
+    }
+  ],
+  "edges": [
+    {
+      "source": "dir:.",
+      "target": "file:README.md",
+      "type": "contains",
+      "detail": null
+    }
+  ]
+}
+```
+
 ## Examples
 
 ### With a depth of 1
