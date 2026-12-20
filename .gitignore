@@ -1,0 +1,27 @@
+# Python environments, caches and test output
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local environment overrides and shareable templates
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Desktop metadata
+.DS_Store
+Thumbs.db
+
+# Local connection overrides and map exports
+/config.local.yml
+/config.local.yaml
+/*-project-map.json
+/output/
