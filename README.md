@@ -35,8 +35,8 @@ cd url-graph
 pip install -r requirements.txt
 ```
 
-### Configuration (TODO)
-Update the configuration file with your Neo4j connection details (config.yml):
+### Neo4j configuration
+[main.py](main.py) reads `config.yml` from the working directory. Set the following keys locally and keep real credentials out of commits.
 ```yaml
 neo4j:
   uri: bolt://localhost:7687
@@ -52,14 +52,14 @@ neo4j:
 python main.py -u https://www.example.com -d 3 # -u/--url to specify URI and -d/--depth to specify depth of graph
 ```
 
-Will dockerize project at some point.
+
 
 ## Access the Neo4j Browser or use Cypher queries to interact with the URL graph.
 Browser URL: http://localhost:7474/browser/
 
 ```cypher
 // Example Cypher Query to find relationships for a specific URL
-MATCH (n:Node {url: 'https://example.com'})
+MATCH (n:Node {url: 'https://www.example.com'})
 -[relationship:parent]-()
 RETURN n, relationship;
 ```
